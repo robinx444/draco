@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<link rel="stylesheet" href="css/core.css">
+</head>
+<body>
+
+<header>🛡️ Admin Dashboard</header>
+
+<div class="container">
+
+  <div class="card">
+    <input id="adminPass" placeholder="Admin Password">
+    <button onclick="adminLogin()">Login</button>
+  </div>
+
+  <div id="adminArea" style="display:none">
+
+    <div class="card">
+      <h3>📊 Live Stats</h3>
+      <p id="stats"></p>
+    </div>
+
+    <div class="card">
+      <h3>👤 Users</h3>
+      <div id="userList"></div>
+    </div>
+
+    <div class="card">
+      <h3>💳 Orders</h3>
+      <div id="orderList"></div>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Tasks</h3>
+      <input id="taskTitle" placeholder="Task title">
+      <input id="taskReward" placeholder="Reward">
+      <button onclick="addTask()">Add Task</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/security.js"></script>
+</body>
+</html>
